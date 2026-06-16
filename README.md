@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Dumitru Russu
+#  Hi, I'm Dumitru Russu
 
 I’m a Data Science student at IT University of Copenhagen with an interest in machine learning, data analysis, finance and applied AI.
 
@@ -8,7 +8,7 @@ I’m a Data Science student at IT University of Copenhagen with an interest in 
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 ### 🔹 Cancerous Lesion Detection
 
@@ -58,7 +58,7 @@ Developed a blog publishing platform with user authentication and database integ
 
 ---
 
-## 🧠 Skills
+##  Skills
 
 **Languages:**
 
@@ -75,11 +75,8 @@ Developed a blog publishing platform with user authentication and database integ
 
 ---
 
-## 📫 Contact Me
+##  Contact Me
 
 * LinkedIn: https://www.linkedin.com/in/russu-dumitru-4a76b8380/
 * Email: [russudum@gmail.com](mailto:russudum@gmail.com)
 
----
-
-⭐ Thanks for visiting my profile!
